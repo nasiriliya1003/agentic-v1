@@ -1,0 +1,48 @@
+.
+├── LICENSE
+├── README.md
+├── data
+│   ├── README.md
+│   ├── airline
+│   │   ├── db.json
+│   │   ├── policy.md
+│   │   └── tasks.json
+│   └── mock
+│       ├── db.json
+│       ├── policy.md
+│       ├── policy_solo.md
+│       └── tasks.json
+├── proj_struc.txt
+├── python
+│   ├── agent
+│   │   ├── README.md
+│   │   ├── build
+│   │   ├── messages.log
+│   │   ├── pyproject.toml
+│   │   ├── src
+│   │   └── supported_models.py
+│   └── mcp_airline
+│       ├── README.md
+│       ├── build
+│       ├── messages.log
+│       ├── pyproject.toml
+│       ├── src
+│       ├── tests
+│       └── ui
+└── typescript
+    ├── README.md
+    ├── agent
+    │   ├── deno.json
+    │   ├── deno.lock
+    │   └── src
+    ├── mcp_airline
+    │   ├── deno.json
+    │   ├── deno.lock
+    │   ├── src
+    │   └── ui
+    └── mcp_taskmgr
+        ├── deno.json
+        ├── deno.lock
+        └── src
+
+20 directories, 25 files
